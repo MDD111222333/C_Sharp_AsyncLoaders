@@ -19,4 +19,5 @@
 
 ### Результат работы программы:
 
-<img width="1350" height="297" alt="изображение" src="https://github.com/user-attachments/assets/b78cb101-2481-454f-94b3-af492ff42cd2" />
+<img width="1584" height="705" alt="изображение" src="https://github.com/user-attachments/assets/f8640360-779d-41b8-8a22-994b32c357d9" />
+
